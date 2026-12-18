@@ -17,3 +17,6 @@ bin/
 
 # Файлы Mac
 .DS_Store
+
+# Папки сборки CLion
+cmake-build-*/
