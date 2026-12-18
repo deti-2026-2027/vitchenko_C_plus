@@ -3,17 +3,15 @@
 
 #include <map>
 #include <string>
-#include <list>
+
 
 class WordCounter {
 public:
-    bool ReadFile(const std::string& fileName);
-    void CountWords();
+    bool ReadFileAndCountWords(const std::string& fileName);
     bool WriteCSV(const std::string& fileName);
 
 private:
     std::map<std::string, int> words;
-    std::list<std::string> lines;
 };
 
 #endif

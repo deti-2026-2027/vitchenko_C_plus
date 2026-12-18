@@ -11,13 +11,11 @@ int main(int argc, char* argv[])
 
     WordCounter counter;
 
-    if (!counter.ReadFile(argv[1]))
+    if (!counter.ReadFileAndCountWords(argv[1]))
     {
         std::cout << "Cannot open input file\n";
         return 1;
     }
-
-    counter.CountWords();
 
     if (!counter.WriteCSV(argv[2]))
     {
@@ -29,3 +27,4 @@ int main(int argc, char* argv[])
 
     return 0;
 }
+
